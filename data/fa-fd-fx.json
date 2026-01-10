@@ -294,7 +294,7 @@
       "owner": [
         "JW",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -624,7 +624,7 @@
       "owner": [
         "JW",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -953,7 +953,7 @@
       "group": "J",
       "owner": [
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -1021,7 +1021,7 @@
       "group": "J",
       "owner": [
         "JC",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -1046,7 +1046,7 @@
       "owner": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -1233,7 +1233,7 @@
       "owner": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -1274,7 +1274,7 @@
       "group": "J",
       "owner": [
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -3212,7 +3212,7 @@
       "group": "J",
       "owner": [
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -5120,7 +5120,7 @@
       "id": "North East",
       "group": "J",
       "owner": [
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -5662,7 +5662,7 @@
       "id": "North East",
       "group": "J",
       "owner": [
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -6141,7 +6141,7 @@
       "group": "J",
       "owner": [
         "JSE",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -6194,7 +6194,7 @@
       "group": "J",
       "owner": [
         "JSE",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -6227,7 +6227,7 @@
       "group": "J",
       "owner": [
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -6278,7 +6278,7 @@
       "group": "J",
       "owner": [
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC",
         "fss/AFRS"
       ],
@@ -6379,7 +6379,7 @@
         "BLT",
         "BLA",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -6419,7 +6419,7 @@
       "owner": [
         "BLA",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8204,7 +8204,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8299,7 +8299,7 @@
       "owner": [
         "HST",
         "HSA",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8388,7 +8388,7 @@
       "group": "APS",
       "owner": [
         "HSA",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8481,7 +8481,7 @@
         "KMT",
         "KMA",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8574,7 +8574,7 @@
       "owner": [
         "KMA",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8912,7 +8912,7 @@
       "group": "TWR",
       "owner": [
         "KNT",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -8964,7 +8964,7 @@
       "group": "APP",
       "owner": [
         "KNT",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -9257,7 +9257,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -9324,7 +9324,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -9385,7 +9385,7 @@
         "DBA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -9573,7 +9573,7 @@
         "DBA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10186,7 +10186,7 @@
       "owner": [
         "LMT",
         "LMA",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10219,7 +10219,7 @@
       "group": "APS",
       "owner": [
         "LMA",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10367,7 +10367,7 @@
       "owner": [
         "MMT",
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10616,7 +10616,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10757,7 +10757,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10854,7 +10854,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -10925,7 +10925,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11210,7 +11210,7 @@
         "DBA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11301,7 +11301,7 @@
       "owner": [
         "PNT",
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11390,7 +11390,7 @@
       "group": "TWR",
       "owner": [
         "PPT",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11411,7 +11411,7 @@
       "group": "APP",
       "owner": [
         "PPT",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11439,7 +11439,7 @@
         "RBT",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11502,7 +11502,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11531,7 +11531,7 @@
         "UPT",
         "JW",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11705,7 +11705,7 @@
         "DBA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11781,7 +11781,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -11873,7 +11873,7 @@
       "group": "TWR",
       "owner": [
         "WKT",
-        "JNE",
+        "JANE",
         "ORR",
         "ORRW",
         "JNW",
@@ -11928,7 +11928,7 @@
       "id": "Waterkloof",
       "group": "APS",
       "owner": [
-        "JNE",
+        "JANE",
         "ORR",
         "ORRW",
         "JNW",
@@ -12101,7 +12101,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -12225,7 +12225,7 @@
         "MGT",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -12362,7 +12362,7 @@
         "MUA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -12454,7 +12454,7 @@
         "MUA",
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ],
       "sectors": [
@@ -12900,7 +12900,7 @@
     "HSA": { "pre": [ "FAHS" ], "type": "APP", "frequency": "126.400", "callsign": "Hoedspruit Approach" },
     "LFI": { "pre": [ "FAHS" ], "type": "CTR", "frequency": "119.000", "callsign": "Lowveld Info" },
     "HST": { "pre": [ "FAHS" ], "type": "TWR", "frequency": "119.600", "callsign": "Hoedspruit Tower" },
-    "JNE": { "colours": [{ "hex": "#3f942c" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "134.400", "callsign": "Johannesburg Area" },
+    "JANE": { "colours": [{ "hex": "#3f942c" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "134.400", "callsign": "Johannesburg Area" },
     "JC": { "colours": [{ "hex": "#deaf23" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "120.300", "callsign": "Johannesburg Area Central" },
     "JE": { "colours": [{ "hex": "#ded123" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "129.100", "callsign": "Johannesburg Area East" },
     "JNW": { "colours": [{ "hex": "#4de32b" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "126.700", "callsign": "Johannesburg Area North West" },
@@ -13003,7 +13003,7 @@
       "coord": [ -29.093789, 26.303964 ],
       "topdown": [
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13133,7 +13133,7 @@
       "callsign": "Hoedspruit",
       "coord": [ -24.36667, 31.03306 ],
       "topdown": [
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13164,7 +13164,7 @@
       "coord": [ -28.80175, 24.763472 ],
       "topdown": [
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13172,7 +13172,7 @@
       "callsign": "Kruger",
       "coord": [ -25.391583, 31.099278 ],
       "topdown": [
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13203,7 +13203,7 @@
       "topdown": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13215,7 +13215,7 @@
       "callsign": "Makhado",
       "coord": [ -23.159453, 29.701503 ],
       "topdown": [
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13244,7 +13244,7 @@
       "topdown": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13257,7 +13257,7 @@
       "coord": [ -25.807447, 25.544469 ],
       "topdown": [
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13321,7 +13321,7 @@
       "callsign": "Waterkloof",
       "coord": [ -25.827689, 28.220892 ],
       "topdown": [
-        "JNE"
+        "JANE"
       ],
       "major": "FAOR"
     },
@@ -13338,7 +13338,7 @@
         "JNW",
         "JSE",
         "JSW",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13378,7 +13378,7 @@
       "coord": [ -25.335483, 27.171633 ],
       "topdown": [
         "JNW",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13387,7 +13387,7 @@
       "callsign": "Polokwane",
       "coord": [ -23.849647, 29.456489 ],
       "topdown": [
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13409,7 +13409,7 @@
       "topdown": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13470,7 +13470,7 @@
       "topdown": [
         "JW",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
@@ -13527,7 +13527,7 @@
       "topdown": [
         "JE",
         "JC",
-        "JNE",
+        "JANE",
         "ZAC"
       ]
     },
