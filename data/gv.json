@@ -53,7 +53,7 @@
         "id": "Sal",
         "group": "APP",
         "owner": [
-            "SCA",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -116,6 +116,7 @@
         "group": "APP",
         "owner": [
             "SCA",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -175,7 +176,8 @@
         "id": "Sao Vicente",
         "group": "APP",
         "owner": [
-            "SCA",
+            "SV",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -231,7 +233,8 @@
         "id": "Sao Nicolau",
         "group": "TWR",
         "owner": [
-            "SCA",
+            "SN",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -287,7 +290,8 @@
         "id": "Fogo",
         "group": "TWR",
         "owner": [
-            "SCA",
+            "SF",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -343,7 +347,8 @@
         "id": "Praia",
         "group": "APP",
         "owner": [
-            "SCA",
+            "NPT",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -403,7 +408,8 @@
         "id": "Maio",
         "group": "TWR",
         "owner": [
-            "SCA",
+            "MA",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -459,6 +465,8 @@
         "id": "Boa Vista",
         "group": "TWR",
         "owner": [
+            "BA",
+            "SCU",
             "SCA",
             "VS"
         ],
@@ -517,6 +525,7 @@
         "owner": [
             "ACT",
             "SCA",
+            "SCU",
             "VS"
         ],
         "sectors": [
@@ -585,8 +594,10 @@
   },
   "positions": {
     "VS": {"callsign": "Sal Control", "frequency": "127.100", "type": "CTR", "pre": ["GVSC"], "colours": [{"hex": "#538c00"}]},
+    "SCU": {"callsign": "Sal Control", "frequency": "128.300", "type": "APP", "pre": ["GVSC"], "colours": [{"hex": "#0000e0"}]},
+    "SCA": {"callsign": "Sal Approach", "frequency": "126.400", "type": "APP", "pre": ["GVSC"], "colours": [{"hex": "#0000e0"}]},
     "ACT": {"callsign": "Amilcabral Tower", "frequency": "119.700", "type": "TWR", "pre": ["GVAC"], "colours": [{"hex": "#003000"}]},
-    "SCA": {"callsign": "Sal Approach", "frequency": "126.400", "type": "APP", "pre": ["GVSC"], "colours": [{"hex": "#0000e0"}]}
+    "SV": {"callsign": "Sao Vicente Tower", "frequency": "118.400", "type": "TWR", "pre": ["GVSV"], "colours": [{"hex": "#003000"}]}
   },
   "callsigns": {
     "DEL": {
@@ -606,14 +617,14 @@
     }
   },
   "airports": {
-    "GVAC": { "callsign": "Amilcabral", "coord": ["16.741389", "-22.949444"], "topdown": ["SCA", "VS"] },
+    "GVAC": { "callsign": "Amilcabral", "coord": ["16.741389", "-22.949444"], "topdown": ["SCU", "SCA", "VS"] },
     "GVAN": { "callsign": "Agostinho Neto/Santo Antao Island", "coord": ["17.202778", "-25.090556"] },
-    "GVBA": { "callsign": "Boa Vista", "coord": ["16.1375", "-22.8894"], "topdown": ["SCA", "VS"] },
-    "GVMA": { "callsign": "Maio", "coord": ["15.156111", "-23.213611"], "topdown": ["SCA", "VS"] },
+    "GVBA": { "callsign": "Boa Vista", "coord": ["16.1375", "-22.8894"], "topdown": ["SCU", "SCA", "VS"] },
+    "GVMA": { "callsign": "Maio", "coord": ["15.156111", "-23.213611"], "topdown": ["SCU", "VS"] },
     "GVMT": { "callsign": "Mosteiros/Fogo Island", "coord": ["15.045", "-24.34"] },
-    "GVNP": { "callsign": "Praia", "coord": ["14.9242", "-23.4939"], "topdown": ["SCA", "VS"] },
-    "GVSF": { "callsign": "Fogo", "coord": ["14.885278", "-24.480278"], "topdown": ["SCA", "VS"] },
-    "GVSN": { "callsign": "Sao Nicolau", "coord": ["16.588333", "-24.284167"], "topdown": ["SCA", "VS"] },
-    "GVSV": { "callsign": "Sao Vicente", "coord": ["16.8331", "-25.0569"], "topdown": ["SCA", "VS"] }
+    "GVNP": { "callsign": "Praia", "coord": ["14.9242", "-23.4939"], "topdown": ["SCU", "VS"] },
+    "GVSF": { "callsign": "Fogo", "coord": ["14.885278", "-24.480278"], "topdown": ["SCU", "VS"] },
+    "GVSN": { "callsign": "Sao Nicolau", "coord": ["16.588333", "-24.284167"], "topdown": ["SCU", "VS"] },
+    "GVSV": { "callsign": "Sao Vicente", "coord": ["16.8331", "-25.0569"], "topdown": ["SCU", "VS"] }
   }
 }
