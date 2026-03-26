@@ -1,10 +1,10 @@
 {
-  "airspace": [
+  "airspaCAE": [
     {
       "id": "West",
       "group": "C",
       "owner": [
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -136,7 +136,7 @@
       "id": "West",
       "group": "C",
       "owner": [
-        "CW",
+        "CAW",
         "ZAC",
         "fss/AFRS"
       ],
@@ -161,8 +161,8 @@
       "id": "East",
       "group": "C",
       "owner": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -264,8 +264,8 @@
       "id": "East",
       "group": "C",
       "owner": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC",
         "fss/AFRS"
       ],
@@ -292,8 +292,8 @@
       "id": "West",
       "group": "J",
       "owner": [
-        "JW",
-        "JC",
+        "JAW2",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -622,8 +622,8 @@
       "id": "West",
       "group": "J",
       "owner": [
-        "JW",
-        "JC",
+        "JAW2",
+        "JAC",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -952,7 +952,7 @@
       "id": "Central",
       "group": "J",
       "owner": [
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -1020,7 +1020,7 @@
       "id": "Central",
       "group": "J",
       "owner": [
-        "JC",
+        "JAC",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -1044,8 +1044,8 @@
       "id": "East",
       "group": "J",
       "owner": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -1231,8 +1231,8 @@
       "id": "East",
       "group": "J",
       "owner": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -1273,7 +1273,7 @@
       "id": "North",
       "group": "J",
       "owner": [
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC"
       ],
@@ -3211,7 +3211,7 @@
       "id": "North",
       "group": "J",
       "owner": [
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -6140,7 +6140,7 @@
       "id": "South East",
       "group": "J",
       "owner": [
-        "JSE",
+        "JASE",
         "JANE",
         "ZAC"
       ],
@@ -6193,7 +6193,7 @@
       "id": "South East",
       "group": "J",
       "owner": [
-        "JSE",
+        "JASE",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -6226,7 +6226,7 @@
       "id": "South West",
       "group": "J",
       "owner": [
-        "JSW",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -6277,7 +6277,7 @@
       "id": "South West",
       "group": "J",
       "owner": [
-        "JSW",
+        "JASW",
         "JANE",
         "ZAC",
         "fss/AFRS"
@@ -6303,8 +6303,8 @@
       "owner": [
         "BET",
         "ELA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -6378,7 +6378,7 @@
       "owner": [
         "BLT",
         "BLA",
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -6418,7 +6418,7 @@
       "group": "APS",
       "owner": [
         "BLA",
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -6796,7 +6796,7 @@
       "owner": [
         "CTT",
         "CTA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -6963,7 +6963,7 @@
       "owner": [
         "CTF",
         "CTA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -7045,7 +7045,7 @@
       "group": "APS",
       "owner": [
         "CTA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -7403,8 +7403,8 @@
       "owner": [
         "ELT",
         "ELA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -7455,8 +7455,8 @@
       "group": "APS",
       "owner": [
         "ELA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -7852,8 +7852,8 @@
       "owner": [
         "GGT",
         "GGA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -7903,8 +7903,8 @@
       "group": "APS",
       "owner": [
         "GGA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -8200,10 +8200,10 @@
       "owner": [
         "GMT",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -8480,7 +8480,7 @@
       "owner": [
         "KMT",
         "KMA",
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -8573,7 +8573,7 @@
       "group": "APS",
       "owner": [
         "KMA",
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -9252,11 +9252,11 @@
       "group": "TWR",
       "owner": [
         "LAT",
-        "ORRW",
+        "JRW",
         "ORR",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -9319,11 +9319,11 @@
       "group": "APP",
       "owner": [
         "LAT",
-        "ORRW",
+        "JRW",
         "ORR",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -9383,8 +9383,8 @@
       "owner": [
         "LET",
         "DBA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -9571,8 +9571,8 @@
       "group": "APS",
       "owner": [
         "DBA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -10277,7 +10277,7 @@
       "owner": [
         "LWT",
         "LWA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -10366,7 +10366,7 @@
       "group": "TWR",
       "owner": [
         "MMT",
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC"
       ],
@@ -10456,7 +10456,7 @@
       "group": "TWR",
       "owner": [
         "OBA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -10544,7 +10544,7 @@
       "group": "APP",
       "owner": [
         "OBA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -10612,10 +10612,10 @@
       "owner": [
         "ORTW",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -10753,10 +10753,10 @@
       "owner": [
         "ORF",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -10850,10 +10850,10 @@
       "group": "APS",
       "owner": [
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -10920,11 +10920,11 @@
       "id": "Johannesburg (West)",
       "group": "APS",
       "owner": [
-        "ORRW",
+        "JRW",
         "ORR",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -10982,8 +10982,8 @@
       "owner": [
         "PET",
         "PEA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -11022,8 +11022,8 @@
       "group": "APS",
       "owner": [
         "PEA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -11208,8 +11208,8 @@
       "owner": [
         "PMT",
         "DBA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -11300,7 +11300,7 @@
       "group": "TWR",
       "owner": [
         "PNT",
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC"
       ],
@@ -11437,8 +11437,8 @@
       "group": "TWR",
       "owner": [
         "RBT",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -11498,10 +11498,10 @@
         "SKT",
         "WKT",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -11529,8 +11529,8 @@
       "group": "TWR",
       "owner": [
         "UPT",
-        "JW",
-        "JC",
+        "JAW2",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -11620,8 +11620,8 @@
       "group": "TWR",
       "owner": [
         "UTT",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -11703,8 +11703,8 @@
       "owner": [
         "VGT",
         "DBA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -11777,10 +11777,10 @@
       "owner": [
         "WBT",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -11875,10 +11875,10 @@
         "WKT",
         "JANE",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "ZAC"
       ],
       "sectors": [
@@ -11930,10 +11930,10 @@
       "owner": [
         "JANE",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "ZAC"
       ],
       "sectors": [
@@ -12007,7 +12007,7 @@
         "YPT",
         "CTT",
         "CTA",
-        "CW",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -12096,11 +12096,11 @@
       "group": "TWR",
       "owner": [
         "GCT",
-        "ORRW",
+        "JRW",
         "ORR",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ],
@@ -12130,8 +12130,8 @@
       "group": "TWR",
       "owner": [
         "BWT",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -12223,8 +12223,8 @@
       "group": "TWR",
       "owner": [
         "MGT",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -12268,8 +12268,8 @@
       "owner": [
         "OHT",
         "GGA",
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ],
       "sectors": [
@@ -12360,8 +12360,8 @@
       "owner": [
         "MUT",
         "MUA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -12452,8 +12452,8 @@
       "group": "APS",
       "owner": [
         "MUA",
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ],
@@ -12885,8 +12885,8 @@
     "BLA": { "pre": [ "FABL" ], "type": "APP", "frequency": "124.300", "callsign": "Bloemfontein Approach" },
     "BLT": { "pre": [ "FABL" ], "type": "TWR", "frequency": "120.800", "callsign": "Bloemfontein Tower" },
     "BWT": { "pre": [ "FABW" ], "type": "TWR", "frequency": "125.600", "callsign": "Karoo Radio" },
-    "CW": { "colours": [{ "hex": "#309df0" }], "pre": [ "FACA" ], "type": "CTR", "frequency": "125.100", "callsign": "Cape Town Area" },
-    "CE": { "colours": [{ "hex": "#3063f0" }], "pre": [ "FACA" ], "type": "CTR", "frequency": "124.700", "callsign": "Cape Town Area East" },
+    "CAW": { "colours": [{ "hex": "#309df0" }], "pre": [ "FACA" ], "type": "CTR", "frequency": "125.100", "callsign": "Cape Town Area" },
+    "CAE": { "colours": [{ "hex": "#3063f0" }], "pre": [ "FACA" ], "type": "CTR", "frequency": "124.700", "callsign": "Cape Town Area East" },
     "CTA": { "pre": [ "FACT" ], "type": "APP", "frequency": "119.700", "callsign": "Cape Town Approach" },
     "CTF": { "pre": [ "FACT" ], "type": "APP", "frequency": "124.350", "callsign": "Cape Town Director" },
     "CTT": { "pre": [ "FACT" ], "type": "TWR", "frequency": "118.100", "callsign": "Cape Town Tower" },
@@ -12901,12 +12901,13 @@
     "LFI": { "pre": [ "FAHS" ], "type": "CTR", "frequency": "119.000", "callsign": "Lowveld Info" },
     "HST": { "pre": [ "FAHS" ], "type": "TWR", "frequency": "119.600", "callsign": "Hoedspruit Tower" },
     "JANE": { "colours": [{ "hex": "#3f942c" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "134.400", "callsign": "Johannesburg Area" },
-    "JC": { "colours": [{ "hex": "#deaf23" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "120.300", "callsign": "Johannesburg Area Central" },
-    "JE": { "colours": [{ "hex": "#ded123" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "129.100", "callsign": "Johannesburg Area East" },
-    "JNW": { "colours": [{ "hex": "#4de32b" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "126.700", "callsign": "Johannesburg Area North West" },
-    "JSE": { "colours": [{ "hex": "#176b04" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "132.150", "callsign": "Johannesburg Area South East" },
-    "JSW": { "colours": [{ "hex": "#7cde66" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "128.300", "callsign": "Johannesburg Area South West" },
-    "JW": { "colours": [{ "hex": "#ab713c" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "118.550", "callsign": "Johannesburg Area West" },
+    "JAC": { "colours": [{ "hex": "#deaf23" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "120.300", "callsign": "Johannesburg Area Central" },
+    "JAE": { "colours": [{ "hex": "#ded123" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "129.100", "callsign": "Johannesburg Area East" },
+    "JANW": { "colours": [{ "hex": "#4de32b" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "126.700", "callsign": "Johannesburg Area North West" },
+    "JASE": { "colours": [{ "hex": "#176b04" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "132.150", "callsign": "Johannesburg Area South East" },
+    "JASW": { "colours": [{ "hex": "#7cde66" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "128.300", "callsign": "Johannesburg Area South West" },
+    "JAW1": { "colours": [{ "hex": "#ab713c" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "118.550", "callsign": "Johannesburg Area West" },
+    "JAW2": { "colours": [{ "hex": "#7185e0" }], "pre": [ "FAJA" ], "type": "CTR", "frequency": "118.550", "callsign": "Johannesburg Area West" },
     "JO": { "pre": [ "FAJO" ], "type": "FSS", "frequency": "120.850", "callsign": "Johannesburg Oceanic" },
     "JO1": { "pre": [ "FAJO" ], "type": "FSS", "frequency": "120.650", "callsign": "Johannesburg Oceanic" },
     "JO2": { "pre": [ "FAJO" ], "type": "FSS", "frequency": "120.450", "callsign": "Johannesburg Oceanic" },
@@ -12932,7 +12933,7 @@
     "ORF": { "pre": [ "FAOR" ], "type": "APP", "frequency": "121.400", "callsign": "Johannesburg Director" },
     "ORTW": { "pre": [ "FAOR" ], "type": "TWR", "frequency": "118.100", "callsign": "OR Tambo Tower" },
     "ORI": { "pre": [ "FAOR" ], "type": "APP", "frequency": "135.000", "callsign": "Johannesburg Radio" },
-    "ORRW": { "pre": [ "FAOR" ], "type": "APP", "frequency": "123.700", "callsign": "Johannesburg Radar" },
+    "JRW": { "pre": [ "FAOR" ], "type": "APP", "frequency": "123.700", "callsign": "Johannesburg Radar" },
     "PAT": { "pre": [ "FAPA" ], "type": "TWR", "frequency": "122.000", "callsign": "Port Alfred Radio" },
     "PEA": { "pre": [ "FAPE" ], "type": "APP", "frequency": "120.400", "callsign": "Port Elizabeth Approach" },
     "PET": { "pre": [ "FAPE" ], "type": "TWR", "frequency": "118.100", "callsign": "Port Elizabeth Tower" },
@@ -13002,7 +13003,7 @@
       "callsign": "Bloemfontein",
       "coord": [ -29.093789, 26.303964 ],
       "topdown": [
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13018,8 +13019,8 @@
       "callsign": "Karoo",
       "coord": [ -32.3, 22.666667 ],
       "topdown": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13027,7 +13028,7 @@
     "FACB": { "callsign": "Colesburg", "coord": [ -30.733586, 25.065081 ] },
     "FACC": { "callsign": "Chitwa Chitwa", "coord": [ -24.739625, 31.561006 ] },
     "FACD": { "callsign": "Cradock", "coord": [ -32.156472, 25.645847 ] },
-    "FACE": { "callsign": "Ceres", "coord": [ -33.316528, 19.427519 ] },
+    "FACAE": { "callsign": "CAEres", "coord": [ -33.316528, 19.427519 ] },
     "FACF": { "callsign": "St Francis Field", "coord": [ -34.187778, 24.831667 ] },
     "FACG": { "callsign": "Caledon", "coord": [ -34.259544, 19.416153 ] },
     "FACH": { "callsign": "Cookhouse", "coord": [ -32.791564, 25.811253 ] },
@@ -13041,15 +13042,15 @@
       "callsign": "Cape Town",
       "coord": [ -33.968144, 18.604639 ],
       "topdown": [
-        "CW",
+        "CAW",
         "ZAC"
       ]
     },
     "FACV": { "callsign": "Calvinia", "coord": [ -31.46667, 19.76639 ] },
-    "FACW": { "callsign": "Clanwilliam", "coord": [ -32.177142, 18.881947 ] },
+    "FACAW": { "callsign": "Clanwilliam", "coord": [ -32.177142, 18.881947 ] },
     "FACX": { "callsign": "Cathchart", "coord": [ -32.276358, 27.151619 ] },
     "FACY": { "callsign": "Stilbaai", "coord": [ -34.350917, 21.426947 ] },
-    "FACZ": { "callsign": "Cedarville", "coord": [ -30.379939, 29.028764 ] },
+    "FACZ": { "callsign": "CAEdarville", "coord": [ -30.379939, 29.028764 ] },
     "FADA": { "callsign": "De Aar", "coord": [ -30.64972, 24.01639 ] },
     "FADB": { "callsign": "Dwaalboom", "coord": [ -24.807222, 26.829722 ] },
     "FADC": { "callsign": "Douglas Cape", "coord": [ -29.075642, 23.80265 ] },
@@ -13070,8 +13071,8 @@
       "callsign": "East London",
       "coord": [ -33.035117, 27.821347 ],
       "topdown": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13092,7 +13093,7 @@
       "callsign": "Grand Central",
       "coord": [ -25.987067, 28.140547 ],
       "topdown": [
-        "ORRW"
+        "JRW"
       ],
       "major": "FAOR"
     },
@@ -13101,8 +13102,8 @@
       "callsign": "George",
       "coord": [ -34.006694, 22.374278 ],
       "topdown": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13147,7 +13148,7 @@
     "FAIS": { "callsign": "Isithebe", "coord": [ -29.105964, 31.407158 ] },
     "FAIV": { "callsign": "Ingwavuma", "coord": [ -27.116797, 32.008567 ] },
     "FAIW": { "callsign": "Ingwelala", "coord": [ -24.161697, 31.394956 ] },
-    "FAJC": { "callsign": "Jackalberry", "coord": [ -24.509431, 31.141686 ] },
+    "FAJAC": { "callsign": "Jackalberry", "coord": [ -24.509431, 31.141686 ] },
     "FAJK": { "callsign": "Jan Kemp Dorp", "coord": [ -27.942339, 24.819283 ] },
     "FAJP": { "callsign": "Joubertina", "coord": [ -33.830794, 23.828092 ] },
     "FAJV": { "callsign": "Jansenville", "coord": [ -32.952256, 24.646803 ] },
@@ -13163,7 +13164,7 @@
       "callsign": "Kimberley",
       "coord": [ -28.80175, 24.763472 ],
       "topdown": [
-        "JC",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13190,7 +13191,7 @@
       "callsign": "Lanseria",
       "coord": [ -25.939711, 27.924675 ],
       "topdown": [
-        "ORRW"
+        "JRW"
       ],
       "major": "FAOR"
     },
@@ -13201,8 +13202,8 @@
       "callsign": "King Shaka",
       "coord": [ -29.614444, 31.116389 ],
       "topdown": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13228,7 +13229,7 @@
       "callsign": "Langebaan",
       "coord": [ -32.9747, 18.161103 ],
       "topdown": [
-        "CW",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13242,8 +13243,8 @@
       "callsign": "Margate",
       "coord": [ -30.856944, 30.343333 ],
       "topdown": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13256,7 +13257,7 @@
       "callsign": "Mafikeng",
       "coord": [ -25.807447, 25.544469 ],
       "topdown": [
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC"
       ]
@@ -13278,8 +13279,8 @@
       "callsign": "Mthatha",
       "coord": [ -31.545833, 28.673611 ],
       "topdown": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13299,7 +13300,7 @@
       "callsign": "Overberg",
       "coord": [ -34.558117, 20.249122 ],
       "topdown": [
-        "CW",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13334,10 +13335,10 @@
       "topdown": [
         "ORF",
         "ORR",
-        "ORRW",
-        "JNW",
-        "JSE",
-        "JSW",
+        "JRW",
+        "JANW",
+        "JASE",
+        "JASW",
         "JANE",
         "ZAC"
       ]
@@ -13355,8 +13356,8 @@
       "callsign": "Port Elizabeth",
       "coord": [ -33.99, 25.610278 ],
       "topdown": [
-        "CE",
-        "CW",
+        "CAE",
+        "CAW",
         "ZAC"
       ]
     },
@@ -13377,7 +13378,7 @@
       "callsign": "Pilanesberg",
       "coord": [ -25.335483, 27.171633 ],
       "topdown": [
-        "JNW",
+        "JANW",
         "JANE",
         "ZAC"
       ]
@@ -13407,8 +13408,8 @@
       "callsign": "Richards Bay",
       "coord": [ -28.740181, 32.093383 ],
       "topdown": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13441,7 +13442,7 @@
     "FASP": { "callsign": "Singita Sabie Sand", "coord": [ -24.801944, 31.421717 ] },
     "FASS": { "callsign": "Sishen", "coord": [ -27.65, 23 ] },
     "FAST": { "callsign": "Somerset East", "coord": [ -32.757336, 25.590522 ] },
-    "FASU": { "callsign": "Sace", "coord": [ -25.9566, 29.210025 ] },
+    "FASU": { "callsign": "SaCAE", "coord": [ -25.9566, 29.210025 ] },
     "FASW": { "callsign": "Slurry", "coord": [ -25.816667, 25.883333 ] },
     "FASX": { "callsign": "Swellendam/Hendrik Swellengrebel", "coord": [ -34.05, 20.483333 ] },
     "FASY": { "callsign": "Syferfontein", "coord": [ -26.348542, 27.779131 ] },
@@ -13463,13 +13464,13 @@
     "FAUC": { "callsign": "Ulco", "coord": [ -28.355228, 24.229078 ] },
     "FAUG": { "callsign": "Ugie", "coord": [ -31.220983, 28.209033 ] },
     "FAUH": { "callsign": "Uitenhage", "coord": [ -33.783333, 25.383333 ] },
-    "FAUL": { "callsign": "Ulundi - Prince Mangosuthu Buthelezi", "coord": [ -28.319472, 31.417056 ] },
+    "FAUL": { "callsign": "Ulundi - PrinCAE Mangosuthu Buthelezi", "coord": [ -28.319472, 31.417056 ] },
     "FAUP": {
       "callsign": "Upington",
       "coord": [ -28.401022, 21.259661 ],
       "topdown": [
-        "JW",
-        "JC",
+        "JAW2",
+        "JAC",
         "JANE",
         "ZAC"
       ]
@@ -13486,7 +13487,7 @@
     "FAVU": { "callsign": "Volksrust", "coord": [ -27.377108, 29.859942 ] },
     "FAVW": { "callsign": "Victoria West", "coord": [ -31.4, 23.15 ] },
     "FAWA": { "callsign": "Warmbaths", "coord": [ -24.908056, 28.304444 ] },
-    "FAWC": { "callsign": "Worcester", "coord": [ -33.666667, 19.416667 ] },
+    "FAWC": { "callsign": "WorCAEster", "coord": [ -33.666667, 19.416667 ] },
     "FAWE": { "callsign": "Welgevonden", "coord": [ -24.203619, 27.900603 ] },
     "FAWI": { "callsign": "Witbank", "coord": [ -25.833778, 29.192625 ] },
     "FAWL": { "callsign": "Williston", "coord": [ -31.383333, 20.933333 ] },
@@ -13525,8 +13526,8 @@
       "callsign": "Maseru",
       "coord": [ -29.454444, 27.555278 ],
       "topdown": [
-        "JE",
-        "JC",
+        "JAE",
+        "JAC",
         "JANE",
         "ZAC"
       ]
